@@ -1,0 +1,7 @@
+hw4_data_subset/
+expts/
+wandb/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
